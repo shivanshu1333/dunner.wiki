@@ -24,6 +24,12 @@ Before working on a pull request please let us know by creating or commenting on
 * Install [Go version 1.13.3](https://tecadmin.net/install-go-on-ubuntu/)
 * Fork and Clone [Dunner](https://github.com/leopardslab/dunner)
 * To install project dependencies, run `make setup`
-* To build project, run `make build`
+* To build project, run `make build`, on running this command `dunner` binary file will be created in `~/go/bin`
 * To run unit tests, run `make test`
-* To run Dunner, modify `.dunner.yaml` and find `dunner` binary file in `~/go/bin`. copy this binary to main directory and run the command like `./dunner <your command>`.
+
+**Also, you can create a** `dunner` **binary file by running** `go build` **in the project directory** _(`go build` will automatically compile the `main.go` program in your current directory generating an executable binary named dunner)_**
+
+**To run Dunner manually**
+* Generate executable binary `dunner` by running `go build` in the project directory.
+* Modify `.dunner.yaml`(as per your testing requirements)
+* Run any dunner command like `./dunner <your command>`.
